@@ -18,7 +18,7 @@ Overview of Best practices and checklists for the installation, optimization and
      *    [Exercise](#exercise)  
      *    [Exercise Answer](#exercise-answer) 
 *    [2 Optimize Section](#project-section)  
-     *    [2.1 Internet Optimization]()  
+     *    [2.1 Internet Optimization](https://github.com/charlesfinney/0010_System_Setup/wiki/2.1_Internet_Opimization)  
      *    [Darkweb surfing](#lesson)  
      *    [Exercise](#exercise)  
      *    [Exercise Answer](#exercise-answer) 
