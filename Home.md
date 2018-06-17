@@ -3,7 +3,7 @@ Installation Optimization and Maintenance of computer systems
   
 <sup>You are very welcome to [contribute info or links](https://github.com/charlesfinney/0010_System_Setup/issues/new)</sup>
 
-## Course Purpose: 
+## Purpose: 
 Overview of Best practices and checklists for the installation, optimization and maintenance of operating systems. 
 
 ## Table of Contents: 
